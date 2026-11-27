@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Score Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Score Predictor</h1>
+        <p>Linear Regression Machine Learning</p>
+
+        <label>Enter Study Hours:</label>
+
+        <input type="number" id="hours"
+               placeholder="Example: 3.5" min="0" step="any">
+
+        <button onclick="predictScore()">
+            Predict Score
+        </button>
+
+        <h2 id="result"></h2>
+
+        <canvas id="chart" width="400" height="250"></canvas>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
